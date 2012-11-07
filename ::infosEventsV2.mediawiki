@@ -1,0 +1,29 @@
+[[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
+
+This class is used to store general information about A/C/Es.
+{| class="wikitable"
+|-
+| typedef struct
+! [[::infosEventsV2|infosEventsV2]]
+| <nowiki>::infosEventsV2</nowiki>
+|-
+! Signature
+! Name
+! Fully Qualified Name
+|-
+| short
+| [[::infosEventsV2::code|code]]
+| <nowiki>::infosEventsV2::code</nowiki>
+|-
+| short
+| [[::infosEventsV2::flags|flags]]
+| <nowiki>::infosEventsV2::flags</nowiki>
+|-
+| short
+| [[::infosEventsV2::nParams|nParams]]
+| <nowiki>::infosEventsV2::nParams</nowiki>
+|-
+| colspan="3" | ''Additional undeclared data not shown''
+|}
+
+This structure contains additional members in memory which are not declared in the code. See [[Macro:EVINFO2_PARAM]] and [[Macro:EVINFO2_PARAMTITLE]].

@@ -51,39 +51,41 @@ This is the class ''you'' define as the main essence of your extension. It conta
 | [[::Extension::~Extension|&lt;destructor&gt;]]
 | <nowiki>::Extension::~Extension</nowiki>
 |-
-| 
-| [[|]]
-| <nowiki></nowiki>
+| short (void)
+| [[::Extension::Handle|Handle]]
+| <nowiki>::Extension::Handle</nowiki>
 |-
-| 
-| [[|]]
-| <nowiki></nowiki>
+| short (void)
+| [[::Extension::Display|Display]]
+| <nowiki>::Extension::Display</nowiki>
 |-
-| 
-| [[|]]
-| <nowiki></nowiki>
+| short (void)
+| [[::Extension::Pause|Pause]]
+| <nowiki>::Extension::Pause</nowiki>
 |-
-| 
-| [[|]]
-| <nowiki></nowiki>
+| short (void)
+| [[::Extension::Continue|Continue]]
+| <nowiki>::Extension::Continue</nowiki>
 |-
-| 
-| [[|]]
-| <nowiki></nowiki>
+| bool (HANDLE)
+| [[::Extension::Save|Save]]
+| <nowiki>::Extension::Save</nowiki>
 |-
-| 
-| [[|]]
-| <nowiki></nowiki>
+| bool (HANDLE)
+| [[::Extension::Load|Load]]
+| <nowiki>::Extension::Load</nowiki>
 |-
-| 
-| [[|]]
-| <nowiki></nowiki>
+| void (int, [[::RD]] *, long, long)
+| [[::Extension::Action|Action]]
+| <nowiki>::Extension::Action</nowiki>
 |-
-| 
-| [[|]]
-| <nowiki></nowiki>
+| long (int, [[::RD]] *, long, long)
+| [[::Extension::Condition|Condition]]
+| <nowiki>::Extension::Condition</nowiki>
 |-
-| 
-| [[|]]
-| <nowiki></nowiki>
+| long (int, [[::RD]] *, long)
+| [[::Extension::Expression|Expression]]
+| <nowiki>::Extension::Expression</nowiki>
+|-
+| colspan="3" | User-Defined Members Not Shown
 |}

@@ -1,0 +1,17 @@
+[[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
+
+This namespace contains content by [http://www.andersriggelsen.dk/ Anders Riggelsen] (aka [https://github.com/Andos Andos]). Namely, it contains a modified version of his Object Selection framework.
+{| class="wikitable"
+|-
+| namespace
+! [[::Riggs|Riggs]]
+| <nowiki>::Riggs</nowiki>
+|-
+! Signature
+! Name
+! Fully Qualified Name
+|-
+| class
+| [[::Riggs::ObjectSelection|ObjectSelection]]
+| <nowiki>::Riggs::ObjectSelection</nowiki>
+|}

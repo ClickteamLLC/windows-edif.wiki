@@ -1,0 +1,6 @@
+[[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
+```cpp
+typedef ::infosEventsV2 *LPINFOEVENTSV2;
+```
+
+This is a typedef of the [[::infosEventsV2]] structure.

@@ -1,6 +1,7 @@
 [[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
-
-<pre>LPEVENTINFOS2 GetEventInformations(LPEVENTINFOS2 eiPtr, short code);</pre>
+```cpp
+LPEVENTINFOS2 GetEventInformations(LPEVENTINFOS2 eiPtr, short code);
+```
 
 Traverses along '''eiPtr''' until eiPtr->infos.code matches '''code'''. This function is used primarily internally by the SDK for A/C/E-related things, such as A/C/E menus. If the given '''code''' does not exist, the function crashes (it needs to be fast, so no security is employed).
 

@@ -1,0 +1,11 @@
+[[Reference#wiki-Project_Settings_Macros|&lt;&lt; Project Settings Macros]]
+```xml
+	<UserMacro
+		Name="MFX_Name"
+		Value="Template.mfx"
+		PerformEnvironmentSet="true"
+	/>
+```
+'''Usage:''' <tt>$(MFX_Name)</tt>
+
+This is a project settings macro that defines the name of the built MFX file for all of the build configurations in the Template project. You should change this in BuildSettings.vsprops for each of your extensions rather than changing the filename for each build configuration individually.

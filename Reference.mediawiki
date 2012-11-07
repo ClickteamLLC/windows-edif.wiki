@@ -108,6 +108,10 @@ Namespaces, classes, data members, member functions, functions, global variables
 | class
 | [[::Extension|Extension]]
 | <nowiki>::Extension</nowiki>
+|-
+| struct
+| [[::EditData|EditData]]
+| <nowiki>::EditData</nowiki>
 |}
 
 === Macros ===

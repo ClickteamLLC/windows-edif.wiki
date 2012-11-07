@@ -1,0 +1,5 @@
+[[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
+```cpp
+typedef ::RD *LPRDATA;
+```
+This is a typedef of a pointer to the [[::RD]] class, used mainly for legacy purposes.

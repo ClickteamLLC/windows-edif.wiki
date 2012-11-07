@@ -1,0 +1,6 @@
+[[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
+```cpp
+typedef ::RD RUNDATA;
+```
+
+This is a typedef of the [[::RD]] class, used mainly for legacy purposes.

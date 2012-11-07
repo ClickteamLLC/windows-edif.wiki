@@ -1,0 +1,117 @@
+[[Home|&lt;&lt; Home]]
+
+This is a(n in)complete reference to the EDIF SDK, including both EDIF-specific features, general MMF2 SDK features, and features the user defines. (For a C++ reference, see [http://www.cplusplus.com/reference/ cplusplus.com's C++ Reference]).
+
+== EDIF SDK ==
+Anything that is part of EDIF that you don't define yourself.
+=== Scoped ===
+Namespaces, classes, data members, member functions, functions, global variables, typedefs, etc. - anything that is within the global scope. Only includes header files that are part of the SDK (e.g. C++ headers and Windows headers are not included).
+{| class="wikitable"
+|-
+! colspan="2" | [[Reference#wiki-Scoped|Global Namespace]]
+| <nowiki>::</nowiki>
+|-
+! Signature
+! Name
+! Fully Qualified Name
+|-
+| namespace
+| [[::Edif|Edif]]
+| <nowiki>::Edif</nowiki>
+|-
+| [[::Edif::SDK]] *
+| [[::SDK|SDK]]
+| <nowiki>::SDK</nowiki>
+|-
+| struct
+| [[::RD|RD]]
+| <nowiki>::RD</nowiki>
+|-
+| typedef [[::RD]]
+| [[::RUNDATA|RUNDATA]]
+| <nowiki>::RUNDATA</nowiki>
+|-
+| typedef [[::RD]] *
+| [[::LPRDATA|LPRDATA]]
+| <nowiki>::LPRDATA</nowiki>
+|-
+| struct
+| [[::SerializedED|SerializedED]]
+| <nowiki>::SerializedED</nowiki>
+|-
+| typedef [[::SerializedED]]
+| [[::EDITDATA|EDITDATA]]
+| <nowiki>::EDITDATA</nowiki>
+|-
+| typedef [[::SerializedED]] *
+| [[::LPEDATA|LPEDATA]]
+| <nowiki>::LPEDATA</nowiki>
+|-
+| namespace
+| [[::Riggs|Riggs]]
+| <nowiki>::Riggs</nowiki>
+|-
+! colspan="3" | General MMF2 SDK
+|-
+| [[::LPEVENTINFOS2]] ([[::LPEVENTINFOS2]], short)
+| [[::GetEventInformations|GetEventInformations]]
+| <nowiki>::GetEventInformations</nowiki>
+|-
+| typedef struct
+| [[::infosEventsV2|infosEventsV2]]
+| <nowiki>::infosEventsV2</nowiki>
+|-
+| typedef [[::infosEventsV2]] *
+| [[::LPINFOEVENTSV2|LPINFOEVENTSV2]]
+| <nowiki>::LPINFOEVENTSV2</nowiki>
+|-
+| typedef struct
+| [[::eventInformations2|eventInformations2]]
+| <nowiki>::eventInformations2</nowiki>
+|-
+| typedef [[::eventInformations2]] *
+| [[::LPEVENTINFOS2|LPEVENTINFOS2]]
+| <nowiki>::LPEVENTINFOS2</nowiki>
+|}
+
+=== Macros ===
+* [[Macro:LinkAction|LinkAction]]
+* [[Macro:LinkCondition|LinkCondition]]
+* [[Macro:LinkExpression|LinkExpression]]
+* [[Macro:MMF2Func|MMF2Func]]
+
+==== General MMF2 SDK ====
+* [[Macro:IS_COMPATIBLE|IS_COMPATIBLE]]
+* [[Macro:EVINFO2_NEXT|EVINFO2_NEXT]]
+* [[Macro:EVINFO2_PARAM|EVINFO2_PARAM]]
+* [[Macro:EVINFO2_PARAMTITLE|EVINFO2_PARAMTITLE]]
+
+==== Build Configuration Dependent ====
+* [[Macro:RUN_ONLY|RUN_ONLY]]
+
+== User defined ==
+Anything that is part of the template project that can be defined by the user on a per-extension basis.
+
+=== Scoped ===
+Namespaces, classes, data members, member functions, functions, global variables, typedefs, etc. - anything that is within the global scope.
+{| class="wikitable"
+|-
+! colspan="2" | [[Reference#wiki-Scoped-2|Global Namespace]]
+| <nowiki>::</nowiki>
+|-
+! Signature
+! Name
+! Fully Qualified Name
+|-
+| class
+| [[::Extension|Extension]]
+| <nowiki>::Extension</nowiki>
+|}
+
+=== Macros ===
+* [[Macro:TGFEXT|TGFEXT]]
+* [[Macro:MMFEXT|MMFEXT]]
+* [[Macro:PROEXT|PROEXT]]
+
+=== Project Settings Macros ===
+* [[ProjMacro:MFX_Name|$(MFX_Name)]]

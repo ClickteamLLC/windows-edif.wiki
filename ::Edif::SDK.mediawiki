@@ -1,0 +1,89 @@
+[[::Edif|&lt;&lt; ::Edif]]
+
+Not to be confused with [[::SDK]], this class is a helper class for EDIF.
+{| class="wikitable"
+|-
+| class
+! [[::Edif::SDK|SDK]]
+| <nowiki>::Edif::SDK</nowiki>
+|-
+! Signature
+! Name
+! Fully Qualified Name
+|-
+| [[::json_value]] &amp;
+| [[::Edif::SDK::json|json]]
+| <nowiki>::Edif::SDK::json</nowiki>
+|-
+| &lt;constructor&gt;([[::mv]] *, [[::json_value]] &amp;)
+| [[::Edif::SDK::SDK|&lt;constructor&gt;]]
+| <nowiki>::Edif::SDK::SDK</nowiki>
+|-
+| &lt;destructor&gt;(void)
+| [[::Edif::SDK::~SDK|&lt;destructor&gt;]]
+| <nowiki>::Edif::SDK::~SDK</nowiki>
+|-
+| <nowiki>::</nowiki>std::vector&lt;short&gt;
+| [[::Edif::SDK::ActionInfos|ActionInfos]]
+| <nowiki>::Edif::SDK::ActionInfos</nowiki>
+|-
+| <nowiki>::</nowiki>std::vector&lt;short&gt;
+| [[::Edif::SDK::ConditionInfos|ConditionInfos]]
+| <nowiki>::Edif::SDK::ConditionInfos</nowiki>
+|-
+| <nowiki>::</nowiki>std::vector&lt;short&gt;
+| [[::Edif::SDK::ExpressionInfos|ExpressionInfos]]
+| <nowiki>::Edif::SDK::ExpressionInfos</nowiki>
+|-
+| void **
+| [[::Edif::SDK::ActionJumps|ActionJumps]]
+| <nowiki>::Edif::SDK::ActionJumps</nowiki>
+|-
+| void **
+| [[::Edif::SDK::ConditionJumps|ConditionJumps]]
+| <nowiki>::Edif::SDK::ConditionJumps</nowiki>
+|-
+| void **
+| [[::Edif::SDK::ExpressionJumps|ExpressionJumps]]
+| <nowiki>::Edif::SDK::ExpressionJumps</nowiki>
+|-
+| <nowiki>::</nowiki>std::vector&lt;void *&gt;
+| [[::Edif::SDK::ActionFunctions|ActionFunctions]]
+| <nowiki>::Edif::SDK::ActionFunctions</nowiki>
+|-
+| <nowiki>::</nowiki>std::vector&lt;void *&gt;
+| [[::Edif::SDK::ConditionFunctions|ConditionFunctios]]
+| <nowiki>::Edif::SDK::ConditionFunctions</nowiki>
+|-
+| <nowiki>::</nowiki>std::vector&lt;void *&gt;
+| [[::Edif::SDK::ExpressionFunctions|ExpressionFunctions]]
+| <nowiki>::Edif::SDK::ExpressionFunctions</nowiki>
+|-
+| <nowiki>::</nowiki>std::vector&lt;char&gt;
+| [[::Edif::SDK::ExpressionTypes|ExpressionTypes]]
+| <nowiki>::Edif::SDK::ExpressionTypes</nowiki>
+|-
+| <nowiki>::</nowiki>std::vector&lt;short&gt;
+| [[::Edif::SDK::ActionFloatFlags|ActionFloatFlags]]
+| <nowiki>::Edif::SDK::ActionFloatFlags</nowiki>
+|-
+| <nowiki>::</nowiki>std::vector&lt;short&gt;
+| [[::Edif::SDK::ConditionFloatFlags|ConditionFloatFlags]]
+| <nowiki>::Edif::SDK::ConditionFloatFlags</nowiki>
+|-
+| <nowiki>::</nowiki>std::vector&lt;short&gt;
+| [[::Edif::SDK::ExpressionFloatFlags|ExpressionFloatFlags]]
+| <nowiki>::Edif::SDK::ExpressionFloatFlags</nowiki>
+|-
+| unsigned char *
+| [[::Edif::SDK::FunctionMemory|FunctionMemory]]
+| <nowiki>::Edif::SDK::FunctionMemory</nowiki>
+|-
+| [[::mv]] *
+| [[::Edif::SDK::mV|mV]]
+| <nowiki>::Edif::SDK::mV</nowiki>
+|-
+| [[::cSurface]] *
+| [[::Edif::SDK::Icon|Icon]]
+| <nowiki>::Edif::SDK::Icon</nowiki>
+|}

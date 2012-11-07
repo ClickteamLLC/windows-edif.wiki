@@ -1,0 +1,6 @@
+[[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
+```cpp
+typedef ::SerializedED *LPEDATA;
+```
+
+This is a typedef of a pointer to the [[::SerializedED]] class, used mainly for legacy purposes.

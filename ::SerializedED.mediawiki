@@ -1,0 +1,21 @@
+[[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
+
+This class is the Edit Data structured as used by MMF2. It is handled by your [[::EditData|EditData]] class, so you should not modify it.
+{| class="wikitable"
+|-
+| struct
+! [[::SerializedED|SerializedED]]
+| <nowiki>::SerializedED</nowiki>
+|-
+! Signature
+! Name
+! Fully Qualified Name
+|-
+| [[::extHeader]]
+| [[::SerializedED::Header|Header]]
+| <nowiki>::SerializedED::Header</nowiki>
+|-
+| char[1]
+| [[::SerializedED::data|data]]
+| <nowiki>::SerializedED::data</nowiki>
+|}

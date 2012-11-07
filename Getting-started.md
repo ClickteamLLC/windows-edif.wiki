@@ -1,6 +1,6 @@
 [<< Home](Home) | [Tutorials >>](Tutorials)
 
-**Note: This tutorial is designed for a yet-to-be-pulled version of EDIF.**
+**Note: This tutorial is designed for a [yet-to-be-pulled](https://github.com/clickteam-sdk/windows-edif/pull/14) version of EDIF.**
 
 If you've used rSDK, you'll know that macros were abused in such a way that lawyer James McLaughlin filed a lawsuit against rSDK developer James McLaughlin, which led to the creation of EDIF by the hands of [Anders Riggelsen](https://github.com/Andos/) and [James McLaughlin](https://github.com/udp/). EDIF aims to make Windows extension development more natural by using real C++, namely a real C++ class for the heart of the extension. It also aims to make language conversions easier - simply by swapping out the external JSON with a translated one, you can translate (almost) the entire extension.
 

@@ -1,0 +1,117 @@
+[[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
+
+This this the general namespace for all things EDIF. Some things are used internally, some are intended for you to use.
+{| class="wikitable"
+|-
+| namespace
+! [[::Edif|Edif]]
+| <nowiki>::Edif</nowiki>
+|-
+! Signature
+! Name
+! Fully Qualified Name
+|-
+| class
+| [[::Edif::SDK|SDK]]
+| <nowiki>::Edif::SDK</nowiki>
+|-
+| class
+| [[::Edif::Runtime|Runtime]]
+| <nowiki>::Edif::Runtime</nowiki>
+|-
+| bool
+| [[::Edif::ExternalJSON|ExternalJSON]]
+| <nowiki>::Edif::ExternalJSON</nowiki>
+|-
+| void (TCHAR *, TCHAR *)
+| [[::Edif::GetSiblingPath|GetSiblingPath]]
+| <nowiki>::Edif::GetSiblingPath</nowiki>
+|-
+| const int
+| [[::Edif::DependencyNotFound|DependencyNotFound]]
+| <nowiki>::Edif::DependencyNotFound</nowiki>
+|-
+| const int
+| [[::Edif::DependencyWasFile|DependencyWasFile]]
+| <nowiki>::Edif::DependencyWasFile</nowiki>
+|-
+| const int
+| [[::Edif::DependencyWasResource|DependencyWasResource]]
+| <nowiki>::Edif::DependencyWasResource</nowiki>
+|-
+| int (char *&amp;, ::size_t &amp;, const TCHAR *, int)
+| [[::Edif::GetDependency|GetDependency]]
+| <nowiki>::Edif::GetDependency</nowiki>
+|-
+| TCHAR * (const char *)
+| [[::Edif::ConvertString|ConvertString]]
+| <nowiki>::Edif::ConvertString</nowiki>
+|-
+| TCHAR * (TCHAR *, const char *, int)
+| [[::Edif::ConvertAndCopyString|ConvertAndCopyString]]
+| <nowiki>::Edif::ConvertAndCopyString</nowiki>
+|-
+| inline void (TCHAR *)
+| [[::Edif::FreeString|FreeString]]
+| <nowiki>::Edif::FreeString</nowiki>
+|-
+| TCHAR[]
+| [[::Edif::LanguageCode|LanguageCode]]
+| <nowiki>::Edif::LanguageCode</nowiki>
+|-
+| bool
+| [[::Edif::IsEdittime|IsEdittime]]
+| <nowiki>::Edif::IsEdittime</nowiki>
+|-
+| HMENU
+| [[::Edif::ActionMenu|ActionMenu]]
+| <nowiki>::Edif::ActionMenu</nowiki>
+|-
+| HMENU
+| [[::Edif::ConditionMenu|ConditionMenu]]
+| <nowiki>::Edif::ConditionMenu</nowiki>
+|-
+| HMENU
+| [[::Edif::ExpressionMenu|ExpressionMenu]]
+| <nowiki>::Edif::ExpressionMenu</nowiki>
+|-
+| HMENU (int, const [[::json_value]] &amp;, HMENU)
+| [[::Edif::LoadMenuJSON|LoadMenuJSON]]
+| <nowiki>::Edif::LoadMenuJSON</nowiki>
+|-
+| int ([[::mv]] *)<br/>void ([[::mv]] *, [[::LPEDATA]])
+| [[::Edif::Init|Init]]
+| <nowiki>::Edif::Init</nowiki>
+|-
+| void ([[::mv]] *)<br/>void ([[::LPEDATA]])
+| [[::Edif::Free|Free]]
+| <nowiki>::Edif::Free</nowiki>
+|-
+| short (__stdcall )([[::LPRDATA]], long, long)
+| [[::Edif::Action|Action]]
+| <nowiki>::Edif::Action</nowiki>
+|-
+| long (__stdcall )([[::LPRDATA]], long, long)
+| [[::Edif::Condition|Condition]]
+| <nowiki>::Edif::Condition</nowiki>
+|-
+| long (__stdcall )([[::LPRDATA]], long)
+| [[::Edif::Expression|Expression]]
+| <nowiki>::Edif::Expression</nowiki>
+|-
+| inline int (int)
+| [[::Edif::ActionID|ActionID]]
+| <nowiki>::Edif::ActionID</nowiki>
+|-
+| inline int (int)
+| [[::Edif::ConditionID|ConditionID]]
+| <nowiki>::Edif::ConditionID</nowiki>
+|-
+| inline int (int)
+| [[::Edif::ExpressionID|ExpressionID]]
+| <nowiki>::Edif::ExpressionID</nowiki>
+|-
+| template&lt;typename T&gt; inline void * (T)
+| [[::Edif::MemberFunctionPointer|MemberFunctionPointer]]
+| <nowiki>::Edif::MemberFunctionPointer</nowiki>
+|}

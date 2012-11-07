@@ -1,0 +1,6 @@
+[[Reference#wiki-Macros|&lt;&lt; Macros]]
+```cpp
+#define LinkCondition(ID, Function) \
+	SDK->ConditionFunctions[ID] = Edif::MemberFunctionPointer(&Extension::Function);
+```
+Given an ID and the name of a member function in the [[::Extension|Extension]] class, associates that member function with the given Condition ID.

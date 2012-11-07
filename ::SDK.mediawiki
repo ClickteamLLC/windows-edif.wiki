@@ -1,0 +1,7 @@
+[[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
+
+```cpp
+extern Edif::SDK * SDK;
+```
+
+This is a global pointer to the in-use instance of the [[::Edif::SDK|SDK]] class.

@@ -1,0 +1,41 @@
+[[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
+
+This class is the Run Data structure as used by MMF2. It is handled internally by EDIF and you should not modify it, however you have access to it for the '''rc''', '''rm''', '''rs''', and '''rv''' pointers, which are non-null depending on the [[::Extension::OELAGS|OEFLAGS]] you define.
+{| class="wikitable"
+|-
+| struct
+! [[::RD|RD]]
+| <nowiki>::RD</nowiki>
+|-
+! Signature
+! Name
+! Fully Qualified Name
+|-
+| [[::headerObject]]
+| [[::RD::rHo|rHo]]
+| <nowiki>::RD::rHo</nowiki>
+|-
+| char[]
+| [[::RD::r|r]]
+| <nowiki>::RD::r</nowiki>
+|-
+| [[::rCom]] *
+| [[::RD::rc|rc]]
+| <nowiki>::RD::rc</nowiki>
+|-
+| [[::rMvt]] *
+| [[::RD::rm|rm]]
+| <nowiki>::RD::rm</nowiki>
+|-
+| [[::rSpr]] *
+| [[::RD::rs|rs]]
+| <nowiki>::RD::rs</nowiki>
+|-
+| [[::rVal]] *
+| [[::RD::rv|rv]]
+| <nowiki>::RD::rv</nowiki>
+|-
+| [[::Extension]] *
+| [[::RD::pExtension|pExtension]]
+| <nowiki>::RD::pExtension</nowiki>
+|}

@@ -1,0 +1,89 @@
+[[Reference#wiki-Scoped-2|&lt;&lt; Global Scope (::)]]
+
+This is the class ''you'' define as the main essence of your extension. It contains your Actions, Conditions, Expressions, any runtime variables or helper functions you need, etc. along with some required members.
+{| class="wikitable"
+|-
+| class
+! [[::Extension|Extension]]
+| <nowiki>::Extension</nowiki>
+|-
+! Signature
+! Name
+! Fully Qualified Name
+|-
+| [[::RD]] *
+| [[::Extension::rd|rd]]
+| <nowiki>::Extension::rd</nowiki>
+|-
+| [[::RunHeader]] *
+| [[::Extension::rh|rh]]
+| <nowiki>::Extension::rh</nowiki>
+|-
+| [[::Edif::Runtime]]
+| [[::Extension::Runtime|Runtime]]
+| <nowiki>::Extension::Runtime</nowiki>
+|-
+| static const int
+| [[::Extension::MinimumBuild|MinimumBuild]]
+| <nowiki>::Extension::MinimumBuild</nowiki>
+|-
+| static const int
+| [[::Extension::Version|Version]]
+| <nowiki>::Extension::Version</nowiki>
+|-
+| static const int
+| [[::Extension::OEFLAGS|OEFLAGS]]
+| <nowiki>::Extension::OEFLAGS</nowiki>
+|-
+| static const int
+| [[::Extension::OEPREFS|OEPREFS]]
+| <nowiki>::Extension::OEPREFS</nowiki>
+|-
+| static const int
+| [[::Extension::WindowProcPriority|WindowProcPriority]]
+| <nowiki>::Extension::WindowProcPriority</nowiki>
+|-
+| &lt;constructor&gt;([[::RD]] *, [[::SerializedED]] *, [[::createObjectInfo]] *)
+| [[::Extension::Extension|&lt;constructor&gt;]]
+| <nowiki>::Extension::Extension</nowiki>
+|-
+| &lt;destructor&gt;(void)
+| [[::Extension::~Extension|&lt;destructor&gt;]]
+| <nowiki>::Extension::~Extension</nowiki>
+|-
+| 
+| [[|]]
+| <nowiki></nowiki>
+|-
+| 
+| [[|]]
+| <nowiki></nowiki>
+|-
+| 
+| [[|]]
+| <nowiki></nowiki>
+|-
+| 
+| [[|]]
+| <nowiki></nowiki>
+|-
+| 
+| [[|]]
+| <nowiki></nowiki>
+|-
+| 
+| [[|]]
+| <nowiki></nowiki>
+|-
+| 
+| [[|]]
+| <nowiki></nowiki>
+|-
+| 
+| [[|]]
+| <nowiki></nowiki>
+|-
+| 
+| [[|]]
+| <nowiki></nowiki>
+|}

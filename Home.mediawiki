@@ -1,0 +1,14 @@
+'''Welcome to the Windows EDIF SDK wiki! [[Extension Development Is Fun|What is EDIF?]]'''
+
+Resources:
+* [[Getting started]]
+* [[Tutorials]]
+* [[Reference]]
+
+VC++ Downloads:
+* [http://www.microsoft.com/en-us/download/details.aspx?id=6506 Visual C++ 2008 Express Edition] ('''vc'''setup.exe)
+* [http://www.microsoft.com/visualstudio/eng/downloads#d-cpp-2010-express Visual C++ 2010 Express Edition]
+
+Dependencies:
+* [https://github.com/udp/json-parser James' JSON Parser] (included)
+* [http://www.andersriggelsen.dk/mmf2_objectselection.php Andos' Object Selection Framework] (modified version included)

@@ -1,0 +1,25 @@
+[[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
+
+This class is used to store general information about A/C/Es.
+{| class="wikitable"
+|-
+| typedef struct
+! [[::eventInformations2|eventInformations2]]
+| <nowiki>::eventInformations2</nowiki>
+|-
+! Signature
+! Name
+! Fully Qualified Name
+|-
+| short
+| [[::eventInformations2::menu|menu]]
+| <nowiki>::eventInformations2::menu</nowiki>
+|-
+| short
+| [[::eventInformations2::string|string]]
+| <nowiki>::eventInformations2::string</nowiki>
+|-
+| [[::infosEventsV2]]
+| [[::eventInformations2::infos|infos]]
+| <nowiki>::eventInformations2::infos</nowiki>
+|}

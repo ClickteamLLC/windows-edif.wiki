@@ -70,7 +70,7 @@ typedef std::basic_string<TCHAR> stdtstring;
 ```
 This essentially evaluates to <tt>std::string</tt> in normal build configurations, and to <tt>std::wstring</tt> in Unicode build configurations, so it is a handy works-in-both class.
 
-Extension.cpp: <constructor>
+Extension.cpp: <nowiki><constructor></nowiki>
 ```cpp
 	LinkAction(0, ActionExample);
 	LinkAction(1, SecondActionExample);

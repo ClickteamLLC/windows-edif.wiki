@@ -1,0 +1,6 @@
+[[Reference#wiki-Scoped|&lt;&lt; Global Scope (::)]]
+```cpp
+typedef ::SerializedED EDITDATA;
+```
+
+This is a typedef of the [[::SerializedED]] class, used mainly for legacy purposes.

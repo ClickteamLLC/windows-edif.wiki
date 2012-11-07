@@ -87,5 +87,5 @@ This is the class ''you'' define as the main essence of your extension. It conta
 | [[::Extension::Expression|Expression]]
 | <nowiki>::Extension::Expression</nowiki>
 |-
-| colspan="3" | User-Defined Members Not Shown
+| colspan="3" | User-defined members not shown - see [[Tutorial: Setting up the ACEs]]
 |}

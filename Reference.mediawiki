@@ -42,7 +42,7 @@ Namespaces, classes, data members, member functions, functions, global variables
 | <nowiki>::SerializedED</nowiki>
 |-
 | typedef [[::SerializedED]]
-| [[::EDITDATA|EDITDATA]]
+| [[::EDITDATA (typedef)|EDITDATA]]
 | <nowiki>::EDITDATA</nowiki>
 |-
 | typedef [[::SerializedED]] *

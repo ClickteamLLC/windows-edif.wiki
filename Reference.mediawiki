@@ -1,5 +1,7 @@
 [[Home|&lt;&lt; Home]]
 
+'''Note: This reference contains information on a [https://github.com/clickteam-sdk/windows-edif/pull/14 yet-to-be-pulled] version of EDIF.'''
+
 This is a(n in)complete reference to the EDIF SDK, including both EDIF-specific features, general MMF2 SDK features, and features the user defines. (For a C++ reference, see [http://www.cplusplus.com/reference/ cplusplus.com's C++ Reference]).
 
 == EDIF SDK ==

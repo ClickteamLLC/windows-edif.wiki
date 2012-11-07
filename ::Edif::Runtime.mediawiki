@@ -1,0 +1,167 @@
+[[::Edif|&lt;&lt; ::Edif]]
+
+This is the helper class for your extension.
+{| class="wikitable"
+|-
+| class
+! [[::Edif::Runtime|Runtime]]
+| <nowiki>::Edif::Runtime</nowiki>
+|-
+! Signature
+! Name
+! Fully Qualified Name
+|-
+| long
+| [[::Edif::Runtime::param1|param1]]
+| <nowiki>::Edif::Runtime::param1</nowiki>
+|-
+| long
+| [[::Edif::Runtime::param2|param2]]
+| <nowiki>::Edif::Runtime::param2</nowiki>
+|-
+| &lt;constructor&gt;([[::LPRDATA]])
+| [[::Edif::Runtime::Runtime|&lt;constructor&gt;]]
+| <nowiki>::Edif::Runtime::Runtime</nowiki>
+|-
+| &lt;destructor&gt;(void)
+| [[::Edif::Runtime::~Runtime|&lt;destructor&gt;]]
+| <nowiki>::Edif::Runtime::~Runtime</nowiki>
+|-
+| void (void)
+| [[::Edif::Runtime::Rehandle|Rehandle]]
+| <nowiki>::Edif::Runtime::Rehandle</nowiki>
+|-
+| void (int)
+| [[::Edif::Runtime::GenerateEvent|GenerateEvent]]
+| <nowiki>::Edif::Runtime::GenerateEvent</nowiki>
+|-
+| void (int)
+| [[::Edif::Runtime::PushEvent|PushEvent]]
+| <nowiki>::Edif::Runtime::PushEvent</nowiki>
+|-
+| void * (::size_t)
+| [[::Edif::Runtime::Allocate|Allocate]]
+| <nowiki>::Edif::Runtime::Allocate</nowiki>
+|-
+| TCHAR * (const TCHAR *)
+| [[::Edif::Runtime::CopyString|CopyString]]
+| <nowiki>::Edif::Runtime::CopyString</nowiki>
+|-
+| void (void)
+| [[::Edif::Runtime::Pause|Pause]]
+| <nowiki>::Edif::Runtime::Pause</nowiki>
+|-
+| void (void)
+| [[::Edif::Runtime::Resume|Resume]]
+| <nowiki>::Edif::Runtime::Resume</nowiki>
+|-
+| void (void)
+| [[::Edif::Runtime::Redisplay|Redisplay]]
+| <nowiki>::Edif::Runtime::Redisplay</nowiki>
+|-
+| void (void)
+| [[::Edif::Runtime::Redraw|Redraw]]
+| <nowiki>::Edif::Runtime::Redraw</nowiki>
+|-
+| [[::LPRO]] (int)
+| [[::Edif::Runtime::LPROFromFixed|LPROFromFixed]]
+| <nowiki>::Edif::Runtime::LPROFromFixed</nowiki>
+|-
+| int ([[::LPRO]])
+| [[::Edif::Runtime::FixedFromLPRO|FixedFromLPRO]]
+| <nowiki>::Edif::Runtime::FixedFromLPRO</nowiki>
+|-
+| void ([[::LPRO]], float)
+| [[::Edif::Runtime::SetAngleOfObject|SetAngleOfObject]]
+| <nowiki>::Edif::Runtime::SetAngleOfObject</nowiki>
+|-
+| void (int, int)
+| [[::Edif::Runtime::SetPosition|SetPosition]]
+| <nowiki>::Edif::Runtime::SetPosition</nowiki>
+|-
+| [[::CallTables]] (void)
+| [[::Edif::Runtime::GetCallTables|GetCallTables]]
+| <nowiki>::Edif::Runtime::GetCallTables</nowiki>
+|-
+| void (int, long)
+| [[::Edif::Runtime::CallMovement|CallMovement]]
+| <nowiki>::Edif::Runtime::CallMovement</nowiki>
+|-
+| void (void)
+| [[::Edif::Runtime::Destroy|Destroy]]
+| <nowiki>::Edif::Runtime::Destroy</nowiki>
+|-
+| void (TCHAR *)
+| [[::Edif::Runtime::GetApplicationDrive|GetApplicationDrive]]
+| <nowiki>::Edif::Runtime::GetApplicationDrive</nowiki>
+|-
+| void (TCHAR *)
+| [[::Edif::Runtime::GetApplicationDirectory|GetApplicationDirectory]]
+| <nowiki>::Edif::Runtime::GetApplicationDirectory</nowiki>
+|-
+| void (TCHAR*)
+| [[::Edif::Runtime::GetApplicationPath|GetApplicationPath]]
+| <nowiki>::Edif::Runtime::GetApplicationPath</nowiki>
+|-
+| void (TCHAR *)
+| [[::Edif::Runtime::GetApplicationName|GetApplicationName]]
+| <nowiki>::Edif::Runtime::GetApplicationName</nowiki>
+|-
+| void (TCHAR *)
+| [[::Edif::Runtime::GetApplicationTempPath|GetApplicationTempPath]]
+| <nowiki>::Edif::Runtime::GetApplicationTempPath</nowiki>
+|-
+| void ([[::prgParam]] *)
+| [[::Edif::Runtime::ExecuteProgram|ExecuteProgram]]
+| <nowiki>::Edif::Runtime::ExecuteProgram</nowiki>
+|-
+| long ([[::EditDebugInfo]] *)
+| [[::Edif::Runtime::EditInteger|EditInteger]]
+| <nowiki>::Edif::Runtime::EditInteger</nowiki>
+|-
+| long ([[::EditDebugInfo]] *)
+| [[::Edif::Runtime::EditText|EditText]]
+| <nowiki>::Edif::Runtime::EditText</nowiki>
+|-
+| bool (void)
+| [[::Edif::Runtime::IsHWA|IsHWA]]
+| <nowiki>::Edif::Runtime::IsHWA</nowiki>
+|-
+| bool (void)
+| [[::Edif::Runtime::IsUnicode|IsUnicode]]
+| <nowiki>::Edif::Runtime::IsUnicode</nowiki>
+|-
+| [[::event]] &amp; (void)
+| [[::Edif::Runtime::CurrentEvent|CurrentEvent]]
+| <nowiki>::Edif::Runtime::CurrentEvent</nowiki>
+|-
+| [[::Riggs::ObjectSelection]]
+| [[::Edif::Runtime::ObjectSelection|ObjectSelection]]
+| <nowiki>::Edif::Runtime::ObjectSelection</nowiki>
+|-
+| void (const TCHAR *, void *)
+| [[::Edif::Runtime::WriteGlobal|WriteGlobal]]
+| <nowiki>::Edif::Runtime::WriteGlobal</nowiki>
+|-
+| void * (const TCHAR *)
+| [[::Edif::Runtime::ReadGlobal|ReadGlobal]]
+| <nowiki>::Edif::Runtime::ReadGlobal</nowiki>
+|-
+| static void ([[::mv]] *, [[::CRunApp]] *, const TCHAR *, void *)
+| [[::Edif::Runtime::WriteGlobal|WriteGlobal]]
+| <nowiki>::Edif::Runtime::WriteGlobal</nowiki>
+|-
+| static void * ([[::mv]] *, [[::CRunApp]] *, const TCHAR *)
+| [[::Edif::Runtime::ReadGlobal|ReadGlobal]]
+| <nowiki>::Edif::Runtime::ReadGlobal</nowiki>
+|-
+| [[::JSContext]] * (void)
+| [[::Edif::Runtime::GetJSContext|GetJSContext]]
+| <nowiki>::Edif::Runtime::GetJSContext</nowiki>
+|-
+! colspan="3" | Protected Members
+|-
+| [[::LPRDATA]]
+| [[::Edif::Runtime::rdPtr|rdPtr]]
+| <nowiki>::Edif::Runtime::rdPtr</nowiki>
+|}

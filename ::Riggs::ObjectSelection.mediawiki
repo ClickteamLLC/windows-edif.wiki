@@ -1,0 +1,87 @@
+[[::Riggs|&lt;&lt; ::Riggs]]
+
+This class is used for modifying MMF2's Selected Object list in the same way the Select Object Extension does. In fact, this class is based on the source code of the Select Object Extension. You can get access to an instance via [[::Edif::Runtime::ObjectSelection]]. It has been modified from its [http://www.andersriggelsen.dk/mmf2_tools.php#Object-selection-framework original version] to accommodate EDIF.
+{| class="wikitable"
+|-
+| class
+! [[::Riggs::ObjectSelection|ObjectSelection]]
+| <nowiki>::Riggs::ObjectSelection</nowiki>
+|-
+! Signature
+! Name
+! Fully Qualified Name
+|-
+| [[::Extension]] *
+| [[::Riggs::ObjectSelection::pExtension|pExtension|]]
+| <nowiki>::Riggs::ObjectSelection::pExtension</nowiki>
+|-
+| &lt;constructor&gt;([[::LPRH]])
+| [[::Riggs::ObjectSelection::ObjectSelection|&lt;constructor&gt;]]
+| <nowiki>::Riggs::ObjectSelection::ObjectSelection</nowiki>
+|-
+| void (short)
+| [[::Riggs::ObjectSelection::SelectAll|SelectAll]]
+| <nowiki>::Riggs::ObjectSelection::SelectAll</nowiki>
+|-
+| void (short)
+| [[::Riggs::ObjectSelection::SelectNone|SelectNone]]
+| <nowiki>::Riggs::ObjectSelection::SelectAll</nowiki>
+|-
+| void ([[::LPRO]])
+| [[::Riggs::ObjectSelection::SelectOneObject|SelectOneObject]]
+| <nowiki>::Riggs::ObjectSelection::SelectOneObject</nowiki>
+|-
+| void (short, [[::LPRO]] *, int)
+| [[::Riggs::ObjectSelection::SelectObjects|SelectObjects]]
+| <nowiki>::Riggs::ObjectSelection::SelectObjects</nowiki>
+|-
+| bool ([[::LPRO]], short)
+| [[::Riggs::ObjectSelection::ObjectIsOfType|ObjectIsOfType]]
+| <nowiki>::Riggs::ObjectSelection::ObjectIsOfType</nowiki>
+|-
+| int (short)
+| [[::Riggs::ObjectSelection::GetNumberOfSelected|GetNumberOfSelected]]
+| <nowiki>::Riggs::ObjectSelection::GetNumberOfSelected</nowiki>
+|-
+| template&lt;class T&gt; bool (short, bool, T)
+| [[::Riggs::ObjectSelection::FilterObjects|FilterObjects]]
+| <nowiki>::Riggs::ObjectSelection::FilterObjects</nowiki>
+|-
+! colspan="3" | Protected Members
+|-
+| [[::LPRH]]
+| [[::Riggs::ObjectSelection::rhPtr|rhPtr]]
+| <nowiki>::Riggs::ObjectSelection::rhPtr</nowiki>
+|-
+| [[::LPOBL]]
+| [[::Riggs::ObjectSelection::ObjectList|ObjectList]]
+| <nowiki>::Riggs::ObjectSelection::ObjectList</nowiki>
+|-
+| [[::LPOIL]]
+| [[::Riggs::ObjectSelection::OiList|OiList]]
+| <nowiki>::Riggs::ObjectSelection::OiList</nowiki>
+|-
+| [[::LPQOI]]
+| [[::Riggs::ObjectSelection::QualToOiList|::Riggs::ObjectSelection::QualToOiList]]
+| <nowiki>::Riggs::ObjectSelection::QualToOiList</nowiki>
+|-
+| int
+| [[::Riggs::ObjectSelection::oiListItemSize|oiListItemSize]]
+| <nowiki>::Riggs::ObjectSelection::oiListItemSize</nowiki>
+|-
+| [[::LPOIL]] (short)
+| [[::Riggs::ObjectSelection::GetOILFromOI|GetOILFromOI]]
+| <nowiki>::Riggs::ObjectSelection::GetOILFromOI</nowiki>
+|-
+| template&lt;class T&gt; bool (void *, T, [[::LPRO]])
+| [[::Riggs::ObjectSelection::DoCallback|DoCallback]]
+| <nowiki>::Riggs::ObjectSelection::DoCallback</nowiki>
+|-
+| template&lt;class T&gt; bool (short, bool, T)
+| [[::Riggs::ObjectSelection::FilterQualifierObjects|FilterQualifierObjects]]
+| <nowiki>::Riggs::ObjectSelection::FilterQualifierObjects</nowiki>
+|-
+| template&lt;class T&gt; bool (short, bool, T)
+| [[::Riggs::ObjectSelection::FilterNonQualifierObjects|FilterNonQualifierObjects]]
+| <nowiki>::Riggs::ObjectSelection::FilterNonQualifierObjects</nowiki>
+|}

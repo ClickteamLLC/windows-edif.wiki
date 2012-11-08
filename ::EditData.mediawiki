@@ -23,9 +23,9 @@ This is a class ''you'' define for your extension's edittime data. You configure
 | [[::EditData::operator=|operator=]]
 | <nowiki>::EditData::operator=</nowiki>
 |-
-| ...
-| [[...|...]]
-| <nowiki>...</nowiki>
+| bool ([[::mv]] *, [[::SerializedED]] *&) const
+| [[::EditData::Serialize|Serialize]]
+| <nowiki>::EditData::Serialize</nowiki>
 |-
 | ...
 | [[...|...]]

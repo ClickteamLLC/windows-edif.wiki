@@ -15,13 +15,13 @@ This is a class ''you'' define for your extension's edittime data. You configure
 | [[::EditData::EditData|&lt;constructor&gt;]]
 | <nowiki>::EditData::EditData</nowiki>
 |-
-| ...
-| [[...|...]]
-| <nowiki>...</nowiki>
+| &lt;constructor&gt;(const [[::EditData]] &)
+| [[::EditData::EditData|&lt;constructor&gt;]]
+| <nowiki>::EditData::EditData</nowiki>
 |-
-| ...
-| [[...|...]]
-| <nowiki>...</nowiki>
+| [[::EditData]] & (const [[::EditData]] &)
+| [[::EditData::operator=|operator=]]
+| <nowiki>::EditData::operator=</nowiki>
 |-
 | ...
 | [[...|...]]

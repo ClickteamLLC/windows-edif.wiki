@@ -5,11 +5,31 @@ This is a class ''you'' define for your extension's edittime data. You configure
 |-
 | struct
 ! [[::EditData|EditData]]
-| <nowiki>::Editdata</nowiki>
+| <nowiki>::EditData</nowiki>
 |-
 ! Signature
 ! Name
 ! Fully Qualified Name
+|-
+| &lt;constructor&gt;(void)
+| [[::EditData::EditData|&lt;constructor&gt;]]
+| <nowiki>::EditData::EditData</nowiki>
+|-
+| ...
+| [[...|...]]
+| <nowiki>...</nowiki>
+|-
+| ...
+| [[...|...]]
+| <nowiki>...</nowiki>
+|-
+| ...
+| [[...|...]]
+| <nowiki>...</nowiki>
+|-
+| ...
+| [[...|...]]
+| <nowiki>...</nowiki>
 |-
 | ...
 | [[...|...]]

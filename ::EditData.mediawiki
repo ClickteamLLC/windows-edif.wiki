@@ -27,12 +27,13 @@ This is a class ''you'' define for your extension's edittime data. You configure
 | [[::EditData::Serialize|Serialize]]
 | <nowiki>::EditData::Serialize</nowiki>
 |-
-| ...
-| [[...|...]]
-| <nowiki>...</nowiki>
+| &lt;constructor&gt;([[::SerializedED]] *)
+| [[::EditData::EditData|&lt;constructor&gt;]]
+| <nowiki>::EditData::EditData</nowiki>
 |-
-| ...
-| [[...|...]]
-| <nowiki>...</nowiki>
+| &lt;destructor&gt;(void)
+| [[::EditData::~EditData|&lt;destructor&gt;]]
+| <nowiki>::EditData::~EditData</nowiki>
 |-
+! colspan="3" | User-defined members not shown - see [[Tutorial: Adding properties and editdata]]
 |}

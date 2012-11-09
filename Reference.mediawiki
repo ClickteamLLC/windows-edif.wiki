@@ -4,8 +4,6 @@
 
 This is a(n in)complete reference to the EDIF SDK, including both EDIF-specific features, general MMF2 SDK features, and features you define. (For a C++ reference, see [http://www.cplusplus.com/reference/ cplusplus.com's C++ Reference]).
 
-__NOTOC__
-
 == EDIF SDK ==
 Anything that is part of EDIF that you don't define yourself.
 === Scoped ===

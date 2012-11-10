@@ -8,9 +8,11 @@ To start, download EDIF by clicking the [download as ZIP](../zipball/master) but
 * **Extensions** - This directory contains the project folders for all one hundred of the amazing extensions you will create in your lifetime.
 * **Inc** - This is the _includes_ folder, which is essentially all the MMF2 SDK headers and the EDIF header. You shouldn't need to bother with these. These files are global to all extensions.
 * **Lib** - This is the _libraries_ folder, which contains a couple MMF2 SDK libraries and also the source files for EDIF. You shouldn't need to bother with these either, unless there is a bug in EDIF. These files are _also_ global to all extensions.
-* **.gitattributes** - This is a file for GitHub functionality, you can delete it if you want to.
-* **.gitignore** - This is _also_ a file for GitHub functionality, you can also delete it if you want to.
+* **.gitattributes** - This is a file for Git functionality, you can delete it if you want to.
+* **.gitignore** - This is _also_ a file for Git functionality, you can also delete it if you want to.
+* **.gitmodules** - Yep, another file for Git functionality - specifically to include James' json-parser in EDIF and have it update automatically.
 * **README.md** - This is the readme file, as shown at the bottom of the repo. It is written in GutHub Flavored MarkDown, so it is best viewed here on _\*gasp\*_ GitHub.
+* **json-parser** - This folder contains James' json-parser, which is used by EDIF for parsing your extension's json file.
 
 Open the Extensions folder and create a copy of the Template project folder. This copied folder will become your first EDIF extension. Go ahead and fire up your favorite flavor of VC++ (2008 or above, express edition will work) and open the Template.sln file. You don't need to worry about renaming the project or solution unless you often lose track of which extension you're working on and need some indicator in the title bar of VC++. Expand the "This Extension" tree on the left and all sub-trees. Oh boy, that's a lot of files. Don't worry - for basic extensions, you'll only have to deal with a few of them. Comments throughout the files can also guide you if you are familiar with C++ and the SDK, in which case you don't really need this guide. The comments are not full documentation - for a complete reference, see the [Reference](./Reference).
 

@@ -1,4 +1,4 @@
-[[Tutorials|&lt;&lt; Tutorials]]
+[[Tutorials|&lt;&lt; Tutorials]] | [[Tutorial: Creating the JSON|Creating the JSON &gt;&gt;]]
 
 As with most extensions, the Actions, Conditions, and Expressions make up most of your extension. In EDIF, they are placed within the scope of the [[::Extension|Extension]] class, so they have access to any data members and member functions you define in it. Before you start designing your A/C/Es, you need to be aware of what kind of parameters are available to you and how they affect each A/C/E.
 

@@ -1,4 +1,4 @@
-[<< Home](Home) | [Tutorials >>](Tutorials)
+[<< Home](Home) | [Tutorials >>](Tutorials) / [Setting up the ACEs >>](Tutorial%3A-Setting-up-the-ACEs)
 
 **Note: This tutorial is designed for a [yet-to-be-pulled](https://github.com/clickteam-sdk/windows-edif/pull/14) version of EDIF.**
 

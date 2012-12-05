@@ -1,9 +1,9 @@
 '''Quick links'''
 * [[Home]]
+* [[Reference]]
 * [[Tutorials]]
 ** [[Getting started]]
 ** [[Tutorial: Setting up the ACEs|Setting up the ACEs]]
 ** [[Tutorial: Creating the JSON|Creating the JSON]]
 ** [[Tutorial: Adding properties and editdata|Adding properties and editdata]]
 ** [[Tutorial: Making visible extensions|Making visible extensions]]
-* [[Reference]]

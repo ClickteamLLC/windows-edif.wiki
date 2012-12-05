@@ -6,6 +6,7 @@ This is a(n in)complete reference to the EDIF SDK, including both EDIF-specific 
 
 == EDIF SDK ==
 Anything that is part of EDIF that you don't define yourself.
+
 === Scoped ===
 Namespaces, classes, data members, member functions, functions, global variables, typedefs, etc. - anything that is within the global scope. Only includes header files that are part of the SDK (e.g. C++ headers and Windows headers are not included).
 {| class="wikitable"

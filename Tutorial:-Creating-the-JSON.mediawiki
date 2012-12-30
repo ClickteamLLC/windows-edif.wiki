@@ -105,4 +105,108 @@ The first main section of the JSON is the ''About'' section:
 
 ''Identifier'' is used by MMF2 to keep rack of your extension in various ways, and shot not change once decided. It can be any four characters (it is always stored as a 32-bit number) and it should be unique - having two different extensions with the same identifier can cause issues when both are in use in MMF2.
 
+Next are the menus for your A/C/Es:
+```json
+	"ActionMenu":
+	[
+		"Separator",
+		[0, "Action Example"],
+		"Separator",
+		["Sub Menu",
+			[1, "Second Action Example"]
+		],
+		"Separator",
+		[0, "A Disabled Menu Item", true],
+		"Separator"
+	],
+	"ConditionMenu":
+	[
+		"Separator",
+		[0, "Are two numbers equal?"]
+	],
+	"ExpressionMenu":
+	[
+		"Separator",
+		[0, "Add two numbers"],
+		[1, "Hello world"],
+		"Separator"
+	]
+```
+The Action and Expression menus should start and end with separators, and the COndition menu should start with a separator but not end with one. This is an aesthetic recommendation - you will see why when you look ate the menus in MMF2; MMF2's own menu items are not by default separated from your own.
+
+An A/C/E in the menu is a list with the first element being the ID of the A/C/E and the second element being the text displayed in the menu:
+```json
+[0, "Action Example"]
+```
+An optional third parameter o ''true'' is used to indicate that the menu entry should be disabled, in which case the ID does not matter:
+```json
+[0, "A Disabled Menu Item", true]
+```
+
+Next are the actual definitions for each individual Action, Condition, and Expression. Actions need to know their display string and their parameters, if any:
+```json
+	"Actions":
+	[
+		{	"Title": "Action Example with parameter %0",
+			"Parameters":
+			[
+				["Integer", "Example Parameter"]
+			]
+		},
+		{	"Title": "Second Action Example"
+		}
+	]
+```
+''Title'' is the display string shown in MMF2 when you hover over a checkmark. %0, %1, ..., %e, and %f correspond to parameters 0-15, respectively. This applies to Conditions as well.
+
+Each parameter has a type and a name. Actions and Conditions support these parameter types: (Taken from Edif.cpp)
+* '''Text''' or '''String''': a string expression, passed as a ```const TCHAR *```
+* '''Filename''' or '''File''': a file parameter, which can be used to include files in the built EXE, or the user can enter a string expression. Passed as a ```const TCHAR *```
+* '''Float''': a 32-bit floating-point expression, passed as a 32-bit ```float```
+* '''Integer''': a 32-bit integral expression, passed as a 32-bit ```signed int```
+* '''Object''': 
+* '''Position''': 
+* '''Create''': 
+* '''SysCreate''': 
+* '''Animation''': 
+* '''Nothing''': 
+* '''Player''': 
+* '''Every''': 
+* '''Key''': 
+* '''Speed''': 
+* '''JoyDirection''': 
+* '''Shoot''': 
+* '''Zone''': 
+* '''Color''' or '''Colour''': 
+* '''Frame''': 
+* '''SampleLoop''': 
+* '''MusicLoop''': 
+* '''NewDirection''': 
+* '''TextNumber''': 
+* '''Click''': 
+* '''Program''': 
+* '''Custom''' or '''Custom*''' where * is any number with any number of digits: 
+
+Conditions are the same as Actions, except that conditions can be set as Trigger/Immediate conditions:
+```json
+	"Conditions":
+	[
+		{	"Title": "%o: Are %0 and %1 equal?",
+			"Parameters":
+			[
+				["Integer", "First number"],
+				["Integer", "Second number"]
+			],
+			"Triggered": false
+		}
+	]
+```
+''Triggered'' indicates whether the condition should be a red immediate event or not, which can only be triggered by code in your extension. Currently in EDIF, a condition is negateable only if it is not triggered.
+
+Only conditions support these parameters:
+* '''Comparison''': 
+* '''StringComparison''': 
+
+Expressions
+
 ''Writing in progress...''

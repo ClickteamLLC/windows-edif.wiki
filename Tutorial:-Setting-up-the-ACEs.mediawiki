@@ -81,3 +81,5 @@ Extension.cpp: <nowiki><constructor></nowiki>
 	LinkExpression(1, HelloWorld);
 ```
 Here, the A/C/Es are actually being linked to IDs that are used throughout MMF2, your extension, and the JSON. The condition IDs are important to remember, especially for triggered conditions (immediate events), because you need the ID to specify which condition to trigger.
+
+[[Tutorials|&lt;&lt; Tutorials]] | [[Tutorial: Creating the JSON|Creating the JSON &gt;&gt;]]

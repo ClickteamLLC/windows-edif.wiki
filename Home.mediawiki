@@ -8,6 +8,7 @@ Resources:
 VC++ Downloads:
 * [http://www.microsoft.com/en-us/download/details.aspx?id=6506 Visual C++ 2008 Express Edition] ('''vc'''setup.exe)
 * [http://www.microsoft.com/visualstudio/eng/downloads#d-cpp-2010-express Visual C++ 2010 Express Edition]
+* [http://www.microsoft.com/visualstudio/eng/downloads#d-2012-express Visual C++ 2012 Express Edition] (choose ''Visual Studio Express 2012 for Windows Desktop'' if you don't have Windows 8)
 
 Dependencies:
 * [https://github.com/udp/json-parser James' JSON Parser] (included)

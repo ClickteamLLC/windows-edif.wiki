@@ -2,6 +2,7 @@
 
 List of tutorials in using EDIF:
 * [[Getting started]]
+** [[Upgrading the project to work with a newer version of Visual Studio]]
 * [[Tutorial: Setting up the ACEs|Setting up the ACEs]]
 * [[Tutorial: Creating the JSON|Creating the JSON]]
 * [[Tutorial: Adding properties and editdata|Adding properties and editdata]]

@@ -160,10 +160,10 @@ Next are the actual definitions for each individual Action, Condition, and Expre
 ''Title'' is the display string shown in MMF2 when you hover over a checkmark. %0, %1, ..., %e, and %f correspond to parameters 0-15, respectively. This applies to Conditions as well.
 
 Each parameter has a type and a name. Actions and Conditions support these parameter types: (Taken from Edif.cpp)
-* '''Text''' or '''String''': a string expression, passed as a ```const TCHAR *```
-* '''Filename''' or '''File''': a file parameter, which can be used to include files in the built EXE, or the user can enter a string expression. Passed as a ```const TCHAR *```
-* '''Float''': a 32-bit floating-point expression, passed as a 32-bit ```float```
-* '''Integer''': a 32-bit integral expression, passed as a 32-bit ```signed int```
+* '''Text''' or '''String''': a string expression, passed as a <tt>const TCHAR *</tt>.
+* '''Filename''' or '''File''': a file parameter, which can be used to include files in the built EXE, or the user can enter a string expression. Passed as a <tt>const TCHAR *</tt>.
+* '''Float''': a 32-bit floating-point expression, passed as a 32-bit <tt>float</tt>.
+* '''Integer''': a 32-bit integral expression, passed as a 32-bit <tt>signed int</tt>.
 * '''Object''': 
 * '''Position''': 
 * '''Create''': 
@@ -207,6 +207,28 @@ Only conditions support these parameters:
 * '''Comparison''': 
 * '''StringComparison''': 
 
-Expressions
+Expressions are the same as actions except that they have to indicate a return type, and the title has o include the opening parenthesis:
+```json
+	"Expressions":
+	[
+		{	"Title": "Add(",
+			"Returns": "Integer",
+			"Parameters":
+			[
+				["Integer", "First number"],
+				["Integer", "Second number"]
+			]
+		},
+		{	"Title": "HelloWorld$(",
+			"Returns": "Text"
+		}
+	]
+```
+''Returns'' is the expression return type. Expressions can only accept and return these types:
+* '''Text''' or '''String''': a string value, passed/returned as a <tt>const TCHAR *</tt>. If returned, the string must remain alive as long as MMF2 needs it - it is recommended to use [[::Edif::Runtime::CopyString|Runtime.CopyString()]] for this.
+* '''Float''': a 32-bit floating point number, passed/returned as a <tt>float</tt>.
+* '''Integer''': a 32-bit integral number, passed/returned as a <tt>signed int</tt>.
 
-''Writing in progress...''
+With this new knowledge of what parameter types are supported, you may have to adjust some of your code - but don't be discouraged. Once created, the JSON is easy to maintain - just be sure to keep eveything in the same order - IDs are based on the order you define the A/C/Es in the JSON, with 0 being the first. You should never reassign or shift IDs once set up - you'll just have to settle with things not being organized the way you would like.
+
+[[Tutorials|&lt;&lt; Tutorials]] / [[Tutorial: Setting up the ACEs|&lt;&lt; Setting up the ACEs]] | [[Tutorial: Adding properties and editdata|Adding properties and editdata &gt;&gt;]]

@@ -1,6 +1,6 @@
 '''Welcome to the Windows EDIF SDK wiki! [[Extension Development Is Fun|What is EDIF?]]'''
 
-Resources:
+Resources: 
 * [[Getting started]]
 * [[Tutorials]]
 * [[Reference]]

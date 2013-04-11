@@ -119,6 +119,3 @@ Namespaces, classes, data members, member functions, functions, global variables
 * [[Macro:TGFEXT|TGFEXT]]
 * [[Macro:MMFEXT|MMFEXT]]
 * [[Macro:PROEXT|PROEXT]]
-
-=== Project Settings Macros ===
-* [[ProjMacro:MFX_Name|$(MFX_Name)]]

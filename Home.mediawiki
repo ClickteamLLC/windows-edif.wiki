@@ -6,7 +6,7 @@ Resources:
 * [[Reference]]
 
 VC++ Downloads:
-* [http://go.microsoft.com/?linkid=7729279 Visual C++ 2008 Express Edition] ''Recommended''
+* [http://go.microsoft.com/?linkid=7729279 Visual C++ 2008 Express Edition] ''Recommended'' (or via [https://www.dreamspark.com/Product/Product.aspx?productid=34 DreamSpark])
 * [http://www.microsoft.com/visualstudio/eng/downloads#d-cpp-2010-express Visual C++ 2010 Express Edition]
 * [http://www.microsoft.com/visualstudio/eng/downloads#d-2012-express Visual C++ 2012 Express Edition] (choose ''Visual Studio Express 2012 for Windows Desktop'' if you don't have Windows 8)
 

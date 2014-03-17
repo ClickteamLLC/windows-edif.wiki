@@ -1,6 +1,6 @@
 [[Home|&lt;&lt; Home]]
 
-'''Note: Some tutorials are designed for a [https://github.com/clickteam-sdk/windows-edif/pull/14 yet-to-be-pulled] version of EDIF - get it [https://github.com/LB--/windows-edif here]'''
+'''Note: Some tutorials are designed for a [https://github.com/ClickteamLLC/windows-edif/pull/19 yet-to-be-pulled] version of EDIF - get it [https://github.com/LB--/windows-edif here]'''
 
 List of tutorials in using EDIF:
 * [[Getting started]]

@@ -1,4 +1,4 @@
-# Upgrading the project to work with a newer version of Visual Studio 2013 ultimate
+# Upgrading the project to work with a newer version of VSC++ "2013 ultimate"
 The template folder in Extensions folder is our core for our new extension copy this folder and paste it on the work space of your PC.
 1. Open your favorite IDE VS C++2008+ We will use VS C++ 2013 Enterprise Edition 
 2. load the template.sln in  VS 2013 

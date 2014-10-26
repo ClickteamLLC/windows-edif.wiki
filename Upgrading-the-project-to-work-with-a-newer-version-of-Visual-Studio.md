@@ -12,4 +12,4 @@ Note:
 After you accept the upgrading of template.sln project it will be upgraded to open on VS C++2013 and **IT will NOT** 
 open by the previous version of VS C++  even the VS version  that used in creating it it will be added to backup folder if you want to open the project In older versions form VS C++ 2013 use the template.sln on backup file .
 ## You can downlaod the upgraded version now 
-[https://github.com/PencilSoft/Upgraded-_version_of_Edif](upgraded Edif SDK)
+[upgraded EDif SDK](https://github.com/PencilSoft/Upgraded-_version_of_Edif)

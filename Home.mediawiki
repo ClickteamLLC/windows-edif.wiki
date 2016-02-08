@@ -10,8 +10,8 @@ VC++ Downloads for the Official EDIF SDK:
 * [http://www.microsoft.com/visualstudio/eng/downloads#d-cpp-2010-express Visual C++ 2010 Express Edition]
 * [http://www.microsoft.com/visualstudio/eng/downloads#d-2012-express Visual C++ 2012 Express Edition] (choose ''Visual Studio Express 2012 for Windows Desktop'' if you don't have Windows 8)
 
-If you are using LB's fork of EDIF, use Visual Studio 2015 or later:  
-https://www.visualstudio.com/
+If you are using LB's fork of EDIF, use Visual Studio 2015 or later:
+* https://www.visualstudio.com/
 
 Dependencies:
 * [https://github.com/udp/json-parser James' JSON Parser] (included)
